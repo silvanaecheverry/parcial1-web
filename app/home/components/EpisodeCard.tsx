@@ -39,7 +39,7 @@ export const EpisodeCard = ({ episode, isFavorite, onToggleFavorite }: Props) =>
 
       <div className="flex justify-between mb-2">
         <h3 className="font-bold">{episode.name}</h3>
-        <p className="text-sm text-gray-500">{episode.air_date}</p>
+        <p className="text-sm">{episode.air_date}</p>
       </div>
 
       {/* personajes */}
@@ -58,7 +58,7 @@ export const EpisodeCard = ({ episode, isFavorite, onToggleFavorite }: Props) =>
         ))}
       </div>
 
-      {/* botón favoritos */}
+      {/* boton favoritos */}
       <button
         className={`mt-3 px-3 py-1 rounded ${
           isFavorite ? "bg-red-500" : "bg-green-500"
